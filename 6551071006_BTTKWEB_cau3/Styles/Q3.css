@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+    color: rgb(228, 24, 24);
+}
+
+body{
+    margin: 10px;
+    padding: auto;
+    word-spacing: 1px;
+}
+b{
+    color: rgb(156, 120, 54);
+    font-style: italic;
+}   
+ol{
+    color: rgba(6, 6, 219, 0.762);
+}
+p{
+    margin-top: 10px;
+    font-style: italic;
+    color: rgb(26, 26, 207);
+}

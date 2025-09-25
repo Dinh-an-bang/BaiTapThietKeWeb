@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    color: #ea092f;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+th, td {
+    border: 1px solid maroon;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #f4cccc;
+    color: #de1010;
+}
+
+td {
+    background: #fff;
+}

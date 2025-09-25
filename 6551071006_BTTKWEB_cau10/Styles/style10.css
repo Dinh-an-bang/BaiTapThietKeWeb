@@ -1,0 +1,50 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .header {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .container {
+            display: flex;
+            border: 5px solid #ccc;
+            min-height: 400px;
+        }
+        .sidebar {
+            width: 220px;
+            background-color: #f0f8ff;
+            border-right: 5px solid #ccc;
+            padding: 10px;
+        }
+        .sidebar ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .sidebar li {
+            margin: 6px 0;
+        }
+        .sidebar a {
+            text-decoration: none;
+            color: blue;
+        }
+        .sidebar a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+        h2 {
+            color: black;
+        }
+        h3 {
+            color: navy;
+        }
+        .requirement {
+            font-weight: bold;
+        }

@@ -1,0 +1,52 @@
+body {
+            font-family: Arial, sans-serif;
+            color: blue;
+        }
+        .container {
+            width: 580px;
+            border: 1px solid black;
+            background-color: #f1fcc3;
+            padding: 10px;
+            margin: 20px auto;
+        }
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #666;
+            padding: 5px;
+        }
+        .success {
+            text-align: center;
+            color: red;
+            font-weight: bold;
+            margin-top: 0%;
+            border: 1px solid #888;
+            padding: 5px;
+        }
+        input[type=text], select {
+            width: 95%;
+            padding: 3px;
+        }
+        input[type=radio] {
+            margin-left: 10px;
+        }
+        fieldset {
+        border: 2px solid brown;
+        padding: 5px;
+        margin: 0;
+        }
+        legend {
+        color: brown;
+        font-style: italic;
+        }   
+        .btn {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid #888;
+        }

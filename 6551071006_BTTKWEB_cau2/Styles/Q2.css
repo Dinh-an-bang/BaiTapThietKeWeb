@@ -1,0 +1,46 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 30px;
+}
+
+/* Bảng chính */
+.main-table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: auto;
+    background-color: #fff;
+}
+
+/* Ô bảng */
+.main-table td {
+    border: none;
+    padding: 8px;
+    vertical-align: top;
+}
+
+/* Cột đầu tiên (Hóa học, Toán học, Tin học) */
+.main-table td:first-child {
+    padding-right: 5px;   /* giảm khoảng cách giữa 2 cột */
+    white-space: nowrap;  /* không cho xuống dòng */
+}
+
+/* Tiêu đề */
+.title {
+    text-align: center;
+    font-size: 26px;
+    color: green;
+    font-weight: bold;
+    padding: 15px;
+}
+
+/* Màu đỏ cho công thức */
+.red {
+    color: red;
+}
+
+/* Khối code */
+pre {
+    font-family: "Courier New", monospace;
+    margin-left: 40px;
+    font-size: 15px;
+}
